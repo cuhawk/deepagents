@@ -10,6 +10,13 @@
 * **code:** drop langgraph-runtime-inmem for the built-in agent server runtime ([#8356](https://github.com/langchain-ai/deepagents/issues/8356)) ([2317b6f](https://github.com/langchain-ai/deepagents/commit/2317b6fc511a61f8ea5c2f4e5680ae81636bce72))
 * **code:** preserve skill-source guidance across SDK updates ([#7828](https://github.com/langchain-ai/deepagents/issues/7828)) ([222f822](https://github.com/langchain-ai/deepagents/commit/222f822e65064421c5362d44f59050eff8dadbe6))
 
+### Dependencies
+
+- `langchain-aws`: `>=1.10.2,<2.0.0` → `>=1.10.3,<2.0.0` (`bedrock` extra)
+- `langchain-mistralai`: `>=1.2.0,<2.0.0` → `>=1.2.1,<2.0.0` (`mistralai` extra)
+- `langgraph-cli`: `>=0.5.0,<1.0.0` → `>=0.5.1,<1.0.0`
+- Removed `langgraph-runtime-inmem`
+
 ## [0.2.20](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.2.19...deepagents-code==0.2.20) (2026-12-10)
 
 ### Features
